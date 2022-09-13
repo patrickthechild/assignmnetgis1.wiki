@@ -16,9 +16,12 @@
 ![4](https://user-images.githubusercontent.com/112857722/189110701-387fa756-225a-4247-9cef-923feb43653c.png)
 - 속성 -> 결합 
 
-![5](https://user-images.githubusercontent.com/112857722/189110749-24f1a78e-dcef-432c-bc3d-3e598ad2ad5f.png)
-- 속성 -> 심볼 -> 분류값 사용 , fly-tipping-borough_2011-12
+![7](https://user-images.githubusercontent.com/112857722/189948761-08c6ce05-c0cb-40a3-b821-b6d70fe50f8e.png)
+![8](https://user-images.githubusercontent.com/112857722/189949088-ec16adac-0f4b-4ea9-8491-0a93ecf095cf.png)
+- Geopackage 생성 -> .csv와 결합
 
-![6](https://user-images.githubusercontent.com/112857722/189110791-54597a64-6f99-4f45-8dbc-07a49c591ec0.png)
-__결과__
+![9](https://user-images.githubusercontent.com/112857722/189949251-9a696529-b63c-4c60-9783-a72068350670.png)
+- 심볼 -> 분류값 사용 -> 분류 
 
+![10](https://user-images.githubusercontent.com/112857722/189949410-c216cbaa-b107-44da-8367-05bcfba450c6.png)
+  **결과**
