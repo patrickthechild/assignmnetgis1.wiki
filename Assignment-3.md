@@ -1,7 +1,8 @@
 # R assignment
 
 ---
-R studio를 이용하여 런던 지도와 불법 쓰레기 투기 정보를 결합하여 그림과 색으로 표현하기
+R studio를 이용하여 
+--런던 지도와 불법 쓰레기 투기 정보를 결합하여 그림과 색으로 표현하기--
 ---
 
 ![1](https://user-images.githubusercontent.com/112857722/191024454-4e540212-d50a-4ca8-bbfc-b57c1e6181b2.png)
@@ -13,7 +14,7 @@ R studio를 이용하여 런던 지도와 불법 쓰레기 투기 정보를 결�
 
 ![4](https://user-images.githubusercontent.com/112857722/191026506-0679c4d3-7c07-4f18-b301-bbce7a486068.png)
 
--결합하기-
+- 결합하기
 
 ![5](https://user-images.githubusercontent.com/112857722/191027095-9dfe1b02-3cab-474b-997d-d97e43bc57b3.png)
 
