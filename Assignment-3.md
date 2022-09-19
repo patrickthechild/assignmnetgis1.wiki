@@ -10,6 +10,6 @@
 
 ![5](https://user-images.githubusercontent.com/112857722/191027095-9dfe1b02-3cab-474b-997d-d97e43bc57b3.png)
 
-진짜 귀여운 애기냄시 폴폴 풍기는 지현
+**결과**
 
 ![6](https://user-images.githubusercontent.com/112857722/191027102-154335f4-ffcb-443f-ab0e-e6fadcc64c87.png)
