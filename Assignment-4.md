@@ -1,5 +1,5 @@
 ![0 download](https://user-images.githubusercontent.com/112857722/193444512-216ee279-2b5e-4fb0-87fa-b1e7317bb259.png)
-- download the date
+- download the data
 
 ![1 vector](https://user-images.githubusercontent.com/112857722/193444521-426a94c7-69a8-4184-8dfa-1929d2369011.png)
 
