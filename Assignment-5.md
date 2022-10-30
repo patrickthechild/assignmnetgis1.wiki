@@ -14,7 +14,10 @@ Chapter 5  Map Making에서  5.6.1부터 5.6.4까지 따라하기
 ![4](https://user-images.githubusercontent.com/112857722/198858758-72c86704-844a-469f-af04-27df134a0f17.PNG)
 
 
-![5](https://user-images.githubusercontent.com/112857722/198858759-e264c5a7-bf97-4817-8bd6-8ef84abfbe7d.PNG)
+![4 1](https://user-images.githubusercontent.com/112857722/198861680-9da2f663-b7a5-4b4c-9c97-5107a21db27a.png)
+
+
+![5](https://user-images.githubusercontent.com/112857722/198861683-e0afbc77-e33c-451b-8d91-0d357227b2ca.png)
 
 
 ![6](https://user-images.githubusercontent.com/112857722/198858760-677c2b43-d850-4685-a575-9a98ab39016b.png)
